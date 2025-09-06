@@ -1,0 +1,405 @@
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+</head>
+<body>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Detox🌱 - 心に寄り添います</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #f7f9fc 0%, #eef5f0 100%);
+            color: #4a5568;
+            font-size: 16px;
+        }
+        
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            background: white;
+            min-height: 100vh;
+            box-shadow: 0 0 15px rgba(0,0,0,0.05);
+        }
+        
+        .header {
+            text-align: center;
+            padding: 25px 15px 20px;
+            background: linear-gradient(135deg, #ffffff 0%, #f8fffe 100%);
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .main-title {
+            font-size: 1.8rem;
+            color: #2d5a3d;
+            margin-bottom: 8px;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+        
+        .subtitle {
+            font-size: 1rem;
+            color: #718096;
+            font-weight: 300;
+            margin-bottom: 15px;
+        }
+        
+        .main-message {
+            font-size: 1rem;
+            color: #4a5568;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+        
+        .content {
+            padding: 20px 15px;
+        }
+        
+        .welcome-section {
+            text-align: center;
+            margin-bottom: 25px;
+            padding: 20px 12px;
+            background: #f7fafc;
+            border-radius: 10px;
+            border-left: 4px solid #48bb78;
+        }
+        
+        .welcome-title {
+            font-size: 1.1rem;
+            color: #2d5a3d;
+            margin-bottom: 12px;
+            font-weight: 400;
+        }
+        
+        .welcome-text {
+            font-size: 0.95rem;
+            color: #4a5568;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+        
+        .key-points {
+            margin-bottom: 25px;
+        }
+        
+        .point-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            padding: 12px;
+            background: #fafafa;
+            border-radius: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .point-icon {
+            color: #48bb78;
+            margin-right: 10px;
+            font-size: 1rem;
+            min-width: 20px;
+        }
+        
+        .point-text {
+            color: #4a5568;
+            line-height: 1.5;
+            font-weight: 300;
+        }
+        
+        .assurance {
+            background: #f0fff4;
+            border-radius: 10px;
+            padding: 18px 15px;
+            margin-bottom: 25px;
+            border: 1px solid #c6f6d5;
+            text-align: center;
+        }
+        
+        .assurance-title {
+            font-size: 1rem;
+            color: #2d5a3d;
+            margin-bottom: 10px;
+            font-weight: 400;
+        }
+        
+        .assurance-text {
+            font-size: 0.85rem;
+            color: #4a5568;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+        
+        .cta-section {
+            text-align: center;
+            padding: 20px 15px;
+            background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .cta-title {
+            font-size: 1rem;
+            color: #2d5a3d;
+            margin-bottom: 8px;
+            font-weight: 400;
+        }
+        
+        .cta-subtitle {
+            font-size: 0.8rem;
+            color: #718096;
+            margin-bottom: 18px;
+            font-weight: 300;
+        }
+        
+        .line-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #48bb78;
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-size: 0.95rem;
+            font-weight: 400;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 10px rgba(72, 187, 120, 0.2);
+        }
+        
+        .line-button:hover {
+            background: #38a169;
+            box-shadow: 0 5px 15px rgba(72, 187, 120, 0.3);
+            transform: translateY(-1px);
+        }
+        
+        .line-icon {
+            width: 18px;
+            height: 18px;
+            margin-right: 6px;
+            fill: currentColor;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 18px 15px;
+            background: #f8fffe;
+            border-top: 1px solid #e2e8f0;
+            color: #718096;
+        }
+        
+        .footer-text {
+            font-size: 0.8rem;
+            margin-bottom: 6px;
+            font-weight: 300;
+        }
+        
+        .privacy-note {
+            font-size: 0.75rem;
+            color: #a0aec0;
+            font-weight: 300;
+        }
+        
+        .heart-decoration {
+            color: #f56565;
+            margin: 0 4px;
+        }
+        
+        /* A6印刷用の調整 */
+        @media print {
+            body {
+                font-size: 14px;
+                background: white;
+            }
+            .container {
+                width: 105mm;
+                height: 148mm;
+                max-width: none;
+                box-shadow: none;
+                margin: 0;
+                overflow: hidden;
+            }
+            .header {
+                padding: 15px 10px 12px;
+            }
+            .content {
+                padding: 15px 10px;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            .point-item, .assurance, .cta-section {
+                margin-bottom: 10px;
+                padding: 10px;
+            }
+            .footer {
+                padding: 12px 10px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                margin: 0;
+                box-shadow: none;
+                max-width: 100%;
+            }
+            
+            .header {
+                padding: 20px 12px 15px;
+            }
+            
+            .content {
+                padding: 15px 12px;
+            }
+            
+            .main-title {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="main-title">Mental Detox🌱</h1>
+            <p class="subtitle">心に寄り添います</p>
+            <p class="main-message">
+                天理教の教えをもとに<br>
+                あなたの心に寄り添いながら<br>
+                お話を伺います
+            </p>
+        </div>
+        
+        <div class="content">
+            <div class="welcome-section">
+                <h2 class="welcome-title">チラシをご覧いただき<br>ありがとうございます</h2>
+                <p class="welcome-text">
+                    どんな小さなことでも構いません<br>
+                    少しの勇気で心が軽くなる<br>
+                    一歩を踏み出してみませんか？
+                </p>
+            </div>
+            
+            <div class="key-points">
+                <div class="point-item">
+                    <span class="point-icon">💬</span>
+                    <div class="point-text">声に出すことで心が軽くなります</div>
+                </div>
+                <div class="point-item">
+                    <span class="point-icon">👥</span>
+                    <div class="point-text">同性が対応するので安心です</div>
+                </div>
+                <div class="point-item">
+                    <span class="point-icon">🕐</span>
+                    <div class="point-text">1時間500円（神様へのお供え）</div>
+                </div>
+                <div class="point-item">
+                    <span class="point-icon">🏛️</span>
+                    <div class="point-text">天理教の教会で落ち着いてお話</div>
+                </div>
+            </div>
+            
+            <div class="assurance">
+                <h3 class="assurance-title">安心してお話ください</h3>
+                <p class="assurance-text">
+                    この活動は勧誘を目的としたものではありません<br>
+                    話すことで気づけなかった気持ちが見えてきます
+                </p>
+            </div>
+            
+            <div class="cta-section">
+                <h3 class="cta-title">ご相談・ご予約はこちらから</h3>
+                <p class="cta-subtitle">LINEで気軽にお申し込みください</p>
+                
+                <a href="https://lin.ee/x5SLTRC" class="line-button">
+                    <svg class="line-icon" viewBox="0 0 24 24">
+                        <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.628-.629.628M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+                    </svg>
+                    LINEでご相談・予約
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p class="footer-text">
+                <span class="heart-decoration">🤲</span>
+                あなたのお気持ちを大切にお聞きします
+                <span class="heart-decoration">🤲</span>
+            </p>
+            <p class="privacy-note">プライバシーは厳重に守られます</p>
+        </div>
+    </div>
+
+    <script>
+        let currentPhotoSlot = null;
+        let photoCount = 0;
+        
+        function selectPhoto(slotNumber) {
+            currentPhotoSlot = slotNumber;
+            document.getElementById('photoInput').click();
+        }
+        
+        function uploadPhotos() {
+            // 空いている最初のスロットを選択
+            for (let i = 1; i <= 4; i++) {
+                const slot = document.getElementById(`photo${i}`);
+                if (!slot.classList.contains('has-image')) {
+                    currentPhotoSlot = i;
+                    break;
+                }
+            }
+            if (currentPhotoSlot) {
+                document.getElementById('photoInput').click();
+            } else {
+                alert('すべてのスロットに写真が設定されています。削除してから新しい写真を追加してください。');
+            }
+        }
+        
+        document.getElementById('photoInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file && currentPhotoSlot) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const slot = document.getElementById(`photo${currentPhotoSlot}`);
+                    slot.style.backgroundImage = `url(${e.target.result})`;
+                    slot.classList.add('has-image');
+                    slot.innerHTML = `📷 写真${currentPhotoSlot}<button class="delete-btn" onclick="deletePhoto(${currentPhotoSlot}, event)">×</button>`;
+                };
+                reader.readAsDataURL(file);
+            }
+            // inputをリセット
+            e.target.value = '';
+        });
+        
+        function deletePhoto(slotNumber, event) {
+            if (event) {
+                event.stopPropagation(); // 親要素のクリックイベントを防ぐ
+            }
+            const slot = document.getElementById(`photo${slotNumber}`);
+            slot.style.backgroundImage = '';
+            slot.classList.remove('has-image');
+            slot.innerHTML = `📷 写真${slotNumber}<button class="delete-btn" onclick="deletePhoto(${slotNumber}, event)">×</button>`;
+        }
+        
+        function clearAllPhotos() {
+            for (let i = 1; i <= 4; i++) {
+                deletePhoto(i);
+            }
+        }
+    </script>
+</body>
+</html>
